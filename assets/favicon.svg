@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AM monogram">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#F8F6F1" stroke="#DDD7CB" stroke-width="2" />
+  <path d="M11 44L19.6 18H23.6L32.2 44H28.1L26 37.3H17.2L15.1 44H11ZM18.3 33.7H24.9L21.6 23.1L18.3 33.7Z" fill="#191D24" />
+  <path d="M35 44V18H39.1L44 33.1L48.9 18H53V44H49.3V25.2L45.4 37.5H42.6L38.7 25.2V44H35Z" fill="#C64725" />
+  <rect x="11" y="48.5" width="42" height="2.4" rx="1.2" fill="#C64725" />
+</svg>

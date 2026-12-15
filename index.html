@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdelrahman Mousa — Lead Software Engineer | AI &amp; Cloud Systems</title>
+  <meta name="description" content="Personal engineering portfolio of Abdelrahman Mousa (@sherbx), Lead Software Engineer at Vodafone in Málaga, Spain, building AI and cloud systems in Python, Go, and TypeScript.">
+  <meta name="author" content="Abdelrahman Mousa">
+  <link rel="canonical" href="https://sherbx.github.io/test/">
+
+  <!-- Open Graph & Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abdelrahman Mousa — Lead Software Engineer | AI &amp; Cloud Systems">
+  <meta property="og:description" content="Polyglot Lead Software Engineer focused on AI &amp; cloud systems, autonomous verification agents, and resilient software engineering.">
+  <meta property="og:url" content="https://sherbx.github.io/test/">
+  <meta property="og:image" content="https://sherbx.github.io/test/assets/autopr-visual.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abdelrahman Mousa — Lead Software Engineer">
+  <meta name="twitter:description" content="Polyglot Lead Software Engineer at Vodafone in Málaga, Spain. Python, Golang, TypeScript, AI &amp; cloud systems.">
+  <meta name="twitter:image" content="https://sherbx.github.io/test/assets/autopr-visual.png">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (_) {}
+  </script>
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Abdelrahman Mousa home">
+        <span class="brand-monogram" aria-hidden="true">AM</span>
+        <span>Abdelrahman Mousa</span>
+      </a>
+
+      <div class="nav-group">
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#featured" class="nav-link">Featured Work</a>
+          <a href="#repositories" class="nav-link">Repositories</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#connect" class="nav-link">Connect</a>
+        </nav>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-btn theme-btn"
+          aria-pressed="false"
+          aria-label="Switch to dark theme"
+        >
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <span id="theme-toggle-label" class="theme-btn-label">Dark</span>
+        </button>
+
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          class="icon-btn mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="mobile-nav-list">
+        <a href="#featured" class="mobile-nav-link">Featured Work <span>01</span></a>
+        <a href="#repositories" class="mobile-nav-link">Repositories <span>02</span></a>
+        <a href="#about" class="mobile-nav-link">About &amp; Stack <span>03</span></a>
+        <a href="#connect" class="mobile-nav-link">Connect <span>04</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <div class="hero-dateline">
+            <span class="hero-dateline-accent">Lead Software Engineer</span>
+            <span class="hero-dateline-sep" aria-hidden="true">/</span>
+            <span>Vodafone</span>
+            <span class="hero-dateline-sep" aria-hidden="true">/</span>
+            <span>Málaga, Spain</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building resilient <em>AI &amp; cloud</em> systems with clarity.
+          </h1>
+
+          <p class="hero-bio">
+            I am a polyglot Lead Software Engineer focused on building AI &amp; cloud systems. I write Python, Golang, TypeScript &amp; bugs... (which I eventually fix!).
+          </p>
+
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary">
+              <span>Explore AutoPR</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/sherbx"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>GitHub @sherbx</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-ledger" aria-label="Engineer profile summary" data-reveal>
+          <div class="profile-ledger-top">
+            <img
+              src="https://avatars.githubusercontent.com/u/109462679?v=4"
+              alt="Portrait of Abdelrahman Mousa"
+              class="profile-avatar"
+              width="72"
+              height="72"
+              decoding="async"
+              onerror="this.onerror=null;this.src='./assets/avatar-fallback.svg';"
+            >
+            <div>
+              <h2 class="profile-name">Abdelrahman Mousa</h2>
+              <p class="profile-handle">@sherbx</p>
+            </div>
+          </div>
+
+          <dl class="ledger-rows">
+            <div class="ledger-row">
+              <dt class="ledger-label">Role</dt>
+              <dd class="ledger-value">Lead Software Engineer</dd>
+            </div>
+            <div class="ledger-row">
+              <dt class="ledger-label">Organization</dt>
+              <dd class="ledger-value">Vodafone</dd>
+            </div>
+            <div class="ledger-row">
+              <dt class="ledger-label">Location</dt>
+              <dd class="ledger-value">Málaga, Spain</dd>
+            </div>
+            <div class="ledger-row">
+              <dt class="ledger-label">Primary Stack</dt>
+              <dd class="ledger-value">Python · Go · TypeScript</dd>
+            </div>
+            <div class="ledger-row">
+              <dt class="ledger-label">Domain</dt>
+              <dd class="ledger-value">
+                <a href="https://sherby.dev" class="ledger-link" target="_blank" rel="noopener noreferrer">sherby.dev</a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Work: AutoPR -->
+    <section id="featured" class="section">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <p class="section-kicker">01 · Featured Case Study</p>
+            <h2 class="section-title">AutoPR — Autonomous AI Engineering Agent</h2>
+          </div>
+          <p class="section-lead">
+            An iterative LangGraph &amp; Google Gemini agent that triages GitHub issues, retrieves hybrid AST/vector context, and verifies every patch inside an isolated sandbox before opening a Pull Request.
+          </p>
+        </header>
+
+        <div class="case-study-top" data-reveal>
+          <figure class="artwork-frame">
+            <img
+              src="./assets/autopr-visual.png"
+              alt="Architectural schematic illustration depicting an iterative software verification and repair loop"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="artwork-caption">
+              <span>FIG. 01 — VERIFICATION-FIRST REPAIR LOOP</span>
+              <span>LANGGRAPH · GEMINI · PYTEST</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <p class="case-summary">
+              Unlike single-pass code generators that emit unverified diffs, AutoPR closes the loop between code synthesis and test execution. Failing test exit codes and <code>stderr</code> traces feed back into the repair node until the suite passes or human escalation triggers.
+            </p>
+
+            <dl class="case-meta-list">
+              <div>
+                <dt class="case-meta-term">Orchestration</dt>
+                <dd class="case-meta-desc">LangGraph State Graph</dd>
+              </div>
+              <div>
+                <dt class="case-meta-term">Model &amp; Runtime</dt>
+                <dd class="case-meta-desc">Google Gemini · Python 3.12</dd>
+              </div>
+              <div>
+                <dt class="case-meta-term">Hybrid Search</dt>
+                <dd class="case-meta-desc">AST + BM25 + BGE Embeddings (RRF)</dd>
+              </div>
+              <div>
+                <dt class="case-meta-term">Verification</dt>
+                <dd class="case-meta-desc">Ephemeral Workspace · pytest</dd>
+              </div>
+            </dl>
+
+            <a
+              href="https://github.com/sherbx/autopr"
+              class="inline-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Inspect repository on GitHub</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive 5-Stage Architecture Explorer -->
+        <article class="explorer" aria-label="AutoPR Architecture Explorer" data-reveal>
+          <div class="explorer-header">
+            <h3 class="explorer-heading">Interactive Architecture Walkthrough</h3>
+            <div class="explorer-controls">
+              <button
+                id="stage-prev"
+                type="button"
+                class="stage-nav-btn"
+                aria-label="Previous pipeline stage"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <span id="stage-counter" class="stage-counter" aria-live="polite">Stage 1 of 5</span>
+              <button
+                id="stage-next"
+                type="button"
+                class="stage-nav-btn"
+                aria-label="Next pipeline stage"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 18l6-6-6-6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="stage-tablist" role="tablist" aria-label="AutoPR pipeline stages">
+            <button
+              id="stage-tab-1"
+              type="button"
+              role="tab"
+              class="stage-tab"
+              aria-selected="true"
+              aria-controls="stage-panel"
+              tabindex="0"
+            >
+              <span class="stage-tab-num">01</span>
+              <span class="stage-tab-label">Triage</span>
+            </button>
+            <button
+              id="stage-tab-2"
+              type="button"
+              role="tab"
+              class="stage-tab"
+              aria-selected="false"
+              aria-controls="stage-panel"
+              tabindex="-1"
+            >
+              <span class="stage-tab-num">02</span>
+              <span class="stage-tab-label">Hybrid Retrieval</span>
+            </button>
+            <button
+              id="stage-tab-3"
+              type="button"
+              role="tab"
+              class="stage-tab"
+              aria-selected="false"
+              aria-controls="stage-panel"
+              tabindex="-1"
+            >
+              <span class="stage-tab-num">03</span>
+              <span class="stage-tab-label">Plan &amp; Patch</span>
+            </button>
+            <button
+              id="stage-tab-4"
+              type="button"
+              role="tab"
+              class="stage-tab"
+              aria-selected="false"
+              aria-controls="stage-panel"
+              tabindex="-1"
+            >
+              <span class="stage-tab-num">04</span>
+              <span class="stage-tab-label">Sandbox Verify</span>
+            </button>
+            <button
+              id="stage-tab-5"
+              type="button"
+              role="tab"
+              class="stage-tab"
+              aria-selected="false"
+              aria-controls="stage-panel"
+              tabindex="-1"
+            >
+              <span class="stage-tab-num">05</span>
+              <span class="stage-tab-label">Self-Repair / PR</span>
+            </button>
+          </div>
+
+          <div id="retry-loop-bar" class="retry-loop-bar">
+            <span class="retry-loop-tag">↺ Iterative Repair Feedback</span>
+            <span>Stages 04 → 03: Failing pytest exit codes, test names &amp; stderr loop back while retries remain.</span>
+          </div>
+
+          <div
+            id="stage-panel"
+            class="stage-panel"
+            role="tabpanel"
+            tabindex="0"
+            aria-labelledby="stage-tab-1"
+            aria-live="polite"
+          >
+            <div>
+              <p id="stage-eyebrow" class="stage-panel-eyebrow">Stage 01 · Triage Node</p>
+              <h4 id="stage-title" class="stage-panel-title">Automated Issue Triage</h4>
+              <p id="stage-desc" class="stage-panel-desc">
+                Evaluates incoming GitHub issue tickets before spending retrieval or synthesis compute. Issues lacking reproduction context or actionable specifications are escalated early to a human maintainer.
+              </p>
+              <div id="stage-chips" class="stage-chips">
+                <span class="stage-chip">LangGraph Node</span>
+                <span class="stage-chip">Actionability Gate</span>
+                <span class="stage-chip">Early Escalation</span>
+              </div>
+            </div>
+
+            <div class="stage-contract">
+              <div class="contract-row">
+                <span class="contract-key">Input</span>
+                <p id="stage-input" class="contract-val">GitHub Issue Ticket</p>
+              </div>
+              <div class="contract-row">
+                <span class="contract-key">Output Contract</span>
+                <p id="stage-output" class="contract-val">is_actionable == True → Retrieval | False → Escalate</p>
+              </div>
+              <div class="contract-row">
+                <span class="contract-key">Loop Behavior</span>
+                <p id="stage-loop" class="contract-val">Pre-flight gate; runs once at ticket ingestion.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Public Repositories Index -->
+    <section id="repositories" class="section">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <p class="section-kicker">02 · Public Index</p>
+            <h2 class="section-title">Selected GitHub Repositories</h2>
+          </div>
+
+          <div class="repo-toolbar" role="group" aria-label="Filter repositories by origin">
+            <button id="filter-all" type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+              All (3)
+            </button>
+            <button id="filter-original" type="button" class="filter-btn" data-filter="original" aria-pressed="false">
+              Original (1)
+            </button>
+            <button id="filter-forks" type="button" class="filter-btn" data-filter="fork" aria-pressed="false">
+              Forks (2)
+            </button>
+          </div>
+        </header>
+
+        <p id="repo-filter-status" class="sr-only" aria-live="polite">Showing 3 all repositories.</p>
+
+        <ul id="repo-list" class="repo-list" data-reveal>
+          <li class="repo-item" data-type="original">
+            <a
+              href="https://github.com/sherbx/autopr"
+              class="repo-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="repo-name-group">
+                <span class="repo-name">autopr</span>
+                <span class="repo-badge repo-badge--original">Original</span>
+              </div>
+              <p class="repo-desc">
+                Autonomous AI software engineering agent built with LangGraph &amp; Google Gemini for issue triage, hybrid retrieval, and sandbox-verified PR generation.
+              </p>
+              <div class="repo-meta">
+                <span class="lang-dot lang-python">Python</span>
+                <svg class="repo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </div>
+            </a>
+          </li>
+
+          <li class="repo-item" data-type="fork">
+            <a
+              href="https://github.com/sherbx/traccar"
+              class="repo-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="repo-name-group">
+                <span class="repo-name">traccar</span>
+                <span class="repo-badge">Fork</span>
+              </div>
+              <p class="repo-desc">
+                Fork of the open-source Traccar GPS Tracking System — server-side telemetry and location tracking platform.
+              </p>
+              <div class="repo-meta">
+                <span class="lang-dot lang-java">Java</span>
+                <svg class="repo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </div>
+            </a>
+          </li>
+
+          <li class="repo-item" data-type="fork">
+            <a
+              href="https://github.com/sherbx/ethereal_guardian"
+              class="repo-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="repo-name-group">
+                <span class="repo-name">ethereal_guardian</span>
+                <span class="repo-badge">Fork</span>
+              </div>
+              <p class="repo-desc">
+                Systems-level C repository fork explored on GitHub.
+              </p>
+              <div class="repo-meta">
+                <span class="lang-dot lang-c">C</span>
+                <svg class="repo-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About & Polyglot Engineering Stack -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <div>
+            <p class="section-kicker">03 · Practice &amp; Stack</p>
+            <h2 class="section-title">Engineering Focus</h2>
+          </div>
+        </header>
+
+        <div id="stack" class="about-grid" data-reveal>
+          <div class="about-prose">
+            <p>
+              Based in <strong>Málaga, Spain</strong>, I lead engineering work at <strong>Vodafone</strong> centered on reliable <strong>AI and cloud systems</strong>. My focus is bridging applied language-model workflows with deterministic software engineering guardrails.
+            </p>
+            <p>
+              Working as a polyglot engineer across <strong>Python</strong>, <strong>Golang</strong>, and <strong>TypeScript</strong> means picking the right runtime for each problem—whether that is AST-indexed code retrieval, concurrent cloud services, or crisp web interfaces—and validating changes through automated verification before shipping.
+            </p>
+          </div>
+
+          <dl class="spec-table" aria-label="Technical capabilities specification">
+            <div class="spec-row">
+              <dt class="spec-label">Languages</dt>
+              <dd class="spec-items">
+                <span>Python</span>
+                <span>Golang</span>
+                <span>TypeScript</span>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-label">AI &amp; Agents</dt>
+              <dd class="spec-items">
+                <span>LangGraph</span>
+                <span>Google Gemini</span>
+                <span>BM25 + Dense Vector RRF</span>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-label">Cloud &amp; Systems</dt>
+              <dd class="spec-items">
+                <span>Distributed Services</span>
+                <span>Ephemeral Sandboxes</span>
+                <span>API Architecture</span>
+              </dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-label">Verification</dt>
+              <dd class="spec-items">
+                <span>pytest</span>
+                <span>AST Analysis</span>
+                <span>Iterative Repair Loops</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Connect -->
+    <section id="connect" class="section">
+      <div class="container connect-panel" data-reveal>
+        <div>
+          <p class="section-kicker">04 · Connect</p>
+          <h2 class="connect-title">
+            Let’s build dependable systems together.
+          </h2>
+          <p id="copy-status" class="copy-feedback" aria-live="polite"></p>
+        </div>
+
+        <div class="connect-actions">
+          <a
+            href="https://github.com/sherbx"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>GitHub</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/sherbx"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>LinkedIn</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <a
+            href="https://sherby.dev"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>sherby.dev</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" />
+            </svg>
+          </a>
+
+          <button id="copy-handle-btn" type="button" class="btn btn-secondary">
+            <span>Copy @sherbx</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Abdelrahman Mousa · Málaga, Spain · Hosted on GitHub Pages</p>
+      <div class="footer-links">
+        <a href="https://github.com/sherbx/test" target="_blank" rel="noopener noreferrer">Source Repository</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>

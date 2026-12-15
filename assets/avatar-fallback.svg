@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144" role="img" aria-label="Abdelrahman Mousa architectural monogram">
+  <rect width="144" height="144" fill="#F0ECE3" />
+  <circle cx="72" cy="72" r="52" fill="none" stroke="#D5CEC0" stroke-width="1.5" stroke-dasharray="4 4" />
+  <circle cx="72" cy="72" r="40" fill="#F8F6F1" stroke="#191D24" stroke-width="1.5" />
+  <path d="M38 92L51.5 52H57.5L71 92H64.8L61.6 81.8H47.4L44.2 92H38ZM49.1 76.2H59.9L54.5 59.8L49.1 76.2Z" fill="#191D24" />
+  <path d="M75 92V52H81.3L89 75.3L96.7 52H103V92H97.3V63.1L91.2 82H86.8L80.7 63.1V92H75Z" fill="#C64725" />
+  <rect x="38" y="99" width="65" height="3" rx="1.5" fill="#C64725" />
+</svg>
